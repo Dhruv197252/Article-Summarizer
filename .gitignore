@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Gradio temporary files
+gradio_cached_examples/
+
+# OS files
+.DS_Store
+Thumbs.db
